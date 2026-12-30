@@ -27,6 +27,10 @@ Windows 用户可选择「更多 → 检查更新」，macOS 用户可选择「M
 
 使用教程和更多信息请访问 [markdown.fly](https://markdown.fly/)。
 
+## 第三方许可
+
+MD++ 使用第三方开源组件。应用资源目录中的 `third-party/THIRD-PARTY-NOTICES.txt` 列出了组件、版权声明、许可条款和相关源码链接。部分许可全文另附于 `third-party/licenses/`。
+
 ---
 
 # MD++ | Desktop releases
@@ -57,3 +61,7 @@ Open the latest release and expand **Assets**. Choose the installer for your ope
 On Windows, choose **More → Check for Updates**. On macOS, choose **MD++ → Check for Updates**. The website compares your installed version with the latest release and provides download links.
 
 For usage guides and more information, visit [markdown.fly](https://markdown.fly/).
+
+## Third-party licenses
+
+MD++ uses third-party open-source components. In the app’s resources, `third-party/THIRD-PARTY-NOTICES.txt` lists the components, copyright notices, license terms, and relevant source code links. Additional license texts are available in `third-party/licenses/`.
